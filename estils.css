@@ -1,0 +1,66 @@
+
+*  {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 276;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+body {
+    margin: 0;
+    padding: 0 33%;
+}
+
+h1 {
+    text-decoration: underline;
+    color: darkcyan;
+    text-align: center;
+}
+
+.selector {
+    color: lightcyan;
+}
+
+.selectors {
+    padding: 5%;
+    border: 1px solid darkcyan;
+    border-radius: 5px;
+}
+
+#universal {
+    color: lightgoldenrodyellow;
+}
+
+h2.selector,
+h2#universal {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+
+span {
+    font-weight: 900;
+    background-color: black;
+    color: white;
+}
+
+li > a {
+    text-decoration: none;
+}
+
+h3 {
+    background-color: rgba(0, 139, 139, 0.5);
+    padding: 0.5px;
+    border-radius: 5px;
+}
+
+#gallery div {
+    width: 100%;
+}
+
+img {
+    width: 100%;
+    border: 1px solid darkcyan;
+    border-radius: 5px;
+}
